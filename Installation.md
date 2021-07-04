@@ -1,4 +1,3 @@
-## Installation
 1. Just clone via git, or download and place the content in your project folder.
 2. Change the configs.php according to your project
 

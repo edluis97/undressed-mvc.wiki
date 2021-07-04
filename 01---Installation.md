@@ -9,7 +9,7 @@ $siteInfo = array(
   "baseURL" => '/',
 );
 
-//If your project is, e.g., inside the 'project' folder placed which is in root
+//If your project is, e.g., inside the 'project' folder which is placed in root
 $siteInfo = array(
   "root"  => $_SERVER['DOCUMENT_ROOT'].'/project',
   "baseURL" => '/project/',
